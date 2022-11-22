@@ -1,0 +1,1 @@
+`sudo pacman -R $(sudo pacman -Qq)` might work if it can ignore HoldPkg
